@@ -1,3 +1,10 @@
+=== 10-Q | Period ending 2026-10-30 | Processed 2026-12-02 ===
+[NUMERIC] fx_designated_notional: $133M → $164M (+23.3%) — exceeds 20% threshold
+[LLM_FLAG] Loss recognized in earnings on non-designated FX forward contracts widened sharply year over year: six months ended October 30, 2026 was $(55)M vs $(9)M for the six months ended October 24, 2025 (~511% increase) — quote: 'Foreign currency exchange contracts		$	( 31	)		$	( 27	)		$	( 55	)		$	( 9	)'. The excerpted text gives no explanation for the swing.
+[LLM_FLAG] Balance Sheet (non-designated) forward notional rose from $995M (April 24, 2026) to $1,162M (October 30, 2026), a ~16.8% sequential increase within this filing's own comparative column; below the 50% flag threshold but noted for context.
+[LLM_FLAG] Item 3 (Quantitative and Qualitative Disclosures About Market Risk) in this excerpt contains no quantitative market-risk data at all — it reads only: 'There have been no material changes in our market risk exposures for the six months ended October 30, 2026, as compared to those discussed in our 2026 Annual Report on Form 10-K.' Every schema field is therefore null/not_found; none were inferred or carried forward.
+[LLM_FLAG] Several schema field descriptions include specific dollar figures in parentheses (e.g. '($4M)', '($2.1B)', '($2.5B)') that do not appear anywhere in section_text. These look like injected/placeholder answers rather than content sourced from the filing and were NOT used to populate any field — flagging in case the schema source needs review.
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-09-28 ===
 [DISAPPEARED_FIELD] total_cash_equivalents_fv: was $2,070M, now missing
 [DISAPPEARED_FIELD] total_marketable_securities_fv: was $1,514M, now missing
