@@ -1,3 +1,13 @@
+=== 10-Q | Period ending 2026-10-31 | Processed 2026-12-03 ===
+[NUMERIC] fx_derivatives_notional: $165M → $199M (+20.6%) — exceeds 20% threshold
+[NUMERIC] fx_not_designated_notional: $46M → $81M (+76.1%) — exceeds 20% threshold
+[LLM_FLAG] fx_not_designated_notional rose from $46M (prior_values) to $81M, a +76% change; the text gives no explanation for the increase in non-designated FX contract notional (it only reports the three-period notional table: $81M at Oct 31 2026 vs $34M at Jan 31 2026 and $75M at Nov 1 2025).
+[LLM_FLAG] No fair-value table for derivative assets/liabilities appears in this excerpt. The only related figure is a $(15)M 'Interest rate swap valuation adjustments' line that adjusts the carrying value of long-term debt directly (fair value hedge basis adjustment) rather than being presented as a derivative asset/liability -- left null rather than mapped into total_derivative_asset/total_derivative_liability to avoid misclassifying a debt-carrying-value adjustment as a derivative fair value.
+[LLM_FLAG] Interest rate swap fair-value-hedge P&L effect flips sign year over year: nine months ended Oct 31 2026 shows $(14)M on the swaps fully offset by +$14M debt carrying-value adjustment (net $0), versus +$7M/$(7)M for the nine months ended Nov 1 2025 -- consistent with a highly effective fair value hedge, not a standalone swing worth separate reporting.
+[LLM_FLAG] fx_forwards_outstanding and the FX/IR notional fields are populated from the derivatives_note section (Note 5) and are not empty, so per the schema instruction ('Use only if derivatives_note fields above are empty') this section's figures were not substituted in -- left null here to avoid a duplicate/conflicting notional figure.
+[LLM_FLAG] ir_sensitivity_100bp requested a 100bp fair-value sensitivity, but the filing discloses only a 50bp net-interest-income sensitivity ($2M increase/decrease), a different basis-point move and a different metric (income impact, not fair value) -- returned null rather than doubling the disclosed 50bp figure to approximate 100bp.
+[LLM_FLAG] interest_rate_exposure fell from a $2.0 billion net asset balance (prior_values) to $1.8 billion, a ~10% change explained in the text by the stated $2.3B cash/equivalents/restricted cash position less $0.5B of debt swapped to floating rate -- both endpoints are legible from the filing, so this is not flagged as unexplained.
+
 === 10-Q | Period ending 2026-08-01 | Processed 2026-09-10 ===
 [DISAPPEARED_FIELD] total_cash_equivalents_fv: was $277M, now missing
 [DISAPPEARED_FIELD] fi_fx_derivatives_notional: was $150M, now missing
