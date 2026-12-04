@@ -1,3 +1,15 @@
+=== 10-Q | Period ending 2026-10-31 | Processed 2026-12-04 ===
+[NUMERIC] total_derivative_asset: $5M → $13M (+160.0%) — exceeds 20% threshold
+[NUMERIC] total_derivative_liability: $18M → $1M (-94.4%) — exceeds 20% threshold
+[NUMERIC] net_derivative_position: $-13M → $12M (+192.3%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $-4M → $7M (+275.0%) — exceeds 20% threshold
+[LLM_FLAG] total_derivative_asset: prior $5M -> current $13M (+160%, >50% threshold). Text shows cash flow hedge currency derivative assets in 'Other current assets' rose to $10M (from $0 at Apr 30, 2026) and new $2M-$3M positions appeared in 'Other assets', but the filing gives no narrative explanation for the magnitude of the move (e.g. no FX rate commentary tied to this line).
+[LLM_FLAG] total_derivative_liability: prior $18M -> current $1M (-94%, >50% threshold). Filing states: 'The aggregate fair value of our derivatives in a net liability position due to counterparties was $14 million at April 30, 2026, and $1 million at October 31, 2026' -- this confirms the direction but gives no causal explanation (e.g. rate moves, contract terminations).
+[LLM_FLAG] expected_12mo_reclass_from_aoci: prior -$4M -> current +$7M, a sign reversal (>50% threshold). Filing quotes only the forward-looking $7M reclass figure as of Oct 31, 2026 and does not reconcile it against the prior period or explain the swing.
+[LLM_FLAG] Net investment hedge debt program: euro-denominated debt (€115M / ~$134M) designated as a net investment hedge 'matured in the first quarter of fiscal 2027' -- a hedge instrument winding down -- while a separate GBP-denominated debt net investment hedge (£299M / ~$401M) remains outstanding, maturing fiscal 2029. These are non-derivative (debt-based) hedges running alongside the derivative cross-currency swap hedges.
+[LLM_FLAG] Of the €300M (~$341M) cross-currency swap notional outstanding at Oct 31, 2026, the filing specifies only $131M 'is designated as a hedge of a portion of our net investment in certain European subsidiaries' -- implying roughly $210M of swap notional is either designated for a different purpose or undesignated; the filing does not say which.
+[LLM_FLAG] Contingent consideration (M&A-linked): a contingent future cash payment liability of up to €90 million to the sellers of the Gin Mare brand under an 'earn-out' provision, fair valued at $13M (Oct 31, 2026) vs $16M (Apr 30, 2026). Not a derivative per the filing, but a deal-contingent payment obligation of possible editorial interest.
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-09-15 ===
 [NUMERIC] fx_derivatives_notional: $586M → $341M (-41.8%) — exceeds 20% threshold
 [NEW_FIELD] commodity_derivatives_notional: appeared for first time ($0M)

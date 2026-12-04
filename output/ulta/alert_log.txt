@@ -1,3 +1,11 @@
+=== 10-Q | Period ending 2026-10-31 | Processed 2026-12-04 ===
+[DISAPPEARED_FIELD] fx_forwards_outstanding: was $0M, now missing
+[NUMERIC] outstanding_borrowings: $340M → $700M (+106.2%) — exceeds 20% threshold
+[VALIDATION] Likely extraction failure: 1/2 previously-populated fields are now null (fx_forwards_outstanding)
+[LLM_FLAG] outstanding_borrowings rose from $339.6M (prior) to $700.4M (current), a ~106% increase exceeding the 50% threshold; the filing gives the three-period comparison ($700.4M / $62.3M / $551.7M) but states no reason for the increase beyond noting borrowings are under the credit facilities — nothing in the section explains the jump.
+[LLM_FLAG] No quantified interest-rate sensitivity figure is disclosed — the filing only characterizes a hypothetical 1% rate increase as 'not material,' so ir_sensitivity_100bp cannot be populated with a number.
+[LLM_FLAG] Section contains no mention of derivative instruments, hedging programmes, notional amounts, counterparties, or fair-value tables of any kind — consistent with a non-derivatives-using issuer, but note the 'no trading purposes' boilerplate does not explicitly rule out non-trading derivative use.
+
 === 10-Q | Period ending 2026-08-01 | Processed 2026-09-01 ===
 [NUMERIC] outstanding_borrowings: $145M → $340M (+134.4%) — exceeds 20% threshold
 [LLM_FLAG] outstanding_borrowings rose from $144.9M (prior extraction) to $339.6M (current), a >100% increase, which exceeds the 50% plausibility threshold. This is directly stated in the filing text (also shown moving $62.3M at Jan 31, 2026 to $339.6M at Aug 1, 2026), so it appears genuine rather than a extraction error, but flagging given the magnitude of the swing.

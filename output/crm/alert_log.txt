@@ -1,3 +1,11 @@
+=== 10-Q | Period ending 2026-10-31 | Processed 2026-12-04 ===
+[NUMERIC] ir_sensitivity_100bp: $36M → $12M (-66.7%) — exceeds 20% threshold
+[NUMERIC] marketable_equity_value: $3M → $23M (+666.7%) — exceeds 20% threshold
+[LLM_FLAG] fx_derivatives_notional is a derived sum (designated $1.5B + non-designated $13.9B = $15.4B); the filing does not state a single combined FX notional figure in this excerpt.
+[LLM_FLAG] No fair-value balance-sheet table (derivative assets/liabilities) or AOCI hedge balances appear in this excerpt — the sliced section text cuts off before any such table and moves into Property and Equipment/Leases boilerplate, so total_derivative_asset, total_derivative_liability, net_derivative_position, cash_flow_hedge_aoci and expected_12mo_reclass_from_aoci could not be located; this may be a section-boundary slicing issue rather than non-disclosure.
+[LLM_FLAG] ir_sensitivity_100bp fell from a prior value of $36M to $12M, a decrease of about 67% (>50% threshold). The filing itself explains the direction: invested cash/cash-equivalents/marketable securities fell from $9.6 billion (Jan 31, 2026) to $7.3 billion (Oct 31, 2026), shrinking the base subject to rate sensitivity — text: 'At January 31, 2026, we had cash, cash equivalents, and marketable securities totaling $9.6 billion. Changes in interest rates of 100 basis points would have resulted in market value changes of $31 million' versus $7.3 billion / $12 million at Oct 31, 2026.
+[LLM_FLAG] marketable_equity_value rose from a prior value of $3.0M to $23M, an increase of about 667% (>50% threshold). Nothing in the text explains the change — the $23M 'Publicly held equity securities' carrying value is simply stated as of October 31, 2026 with no narrative on what changed.
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-09-01 ===
 [DISAPPEARED_FIELD] total_cash_equivalents_fv: was $6,826M, now missing
 [DISAPPEARED_FIELD] total_marketable_securities_fv: was $2,902M, now missing

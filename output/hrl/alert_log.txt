@@ -1,3 +1,16 @@
+=== 10-K | Period ending 2026-10-25 | Processed 2026-12-04 ===
+[DISAPPEARED_FIELD] total_derivative_asset: was $20M, now missing
+[DISAPPEARED_FIELD] total_derivative_liability: was $5M, now missing
+[DISAPPEARED_FIELD] net_derivative_position: was $16M, now missing
+[DISAPPEARED_FIELD] cash_flow_hedge_aoci: was $19M, now missing
+[NUMERIC] commodity_hedge_fair_value: $17M → $-9M (-152.9%) — exceeds 20% threshold
+[VALIDATION] Likely extraction failure: 4/12 previously-populated fields are now null (total_derivative_asset, total_derivative_liability, net_derivative_position, cash_flow_hedge_aoci)
+[LLM_FLAG] Subsequent event / deal-linked hedge: text states 'Subsequent to the end of the fiscal year, the Company entered into a pay-fixed, receive-floating interest rate swap in connection with the Brakebush financing.' This is a new, M&A-linked interest rate swap entered after FY2026 period-end; no notional or terms are given in this excerpt and it is not reflected in any FY2026 balance-sheet figures. Worth following up for size/terms once disclosed.
+[LLM_FLAG] The $1.25 billion interest rate lock notional mentioned in this note is historical (designated in Q2 FY2021, lifted in Q3 FY2021 when the related notes were issued) and does not represent a current outstanding notional, so it was not used for ir_swap_notional.
+[LLM_FLAG] commodity_hedge_fair_value moved from the prior extraction of $17.0 million to $(9.0) million this period (a sign flip, >50% change). However, the filing's OWN comparative figure for the same prior date (October 26, 2025) is stated as $5.5 million, not $17.0 million: 'the fair value of the Company's cash flow commodity contracts as of October 25, 2026, was $(9.0) million compared to $5.5 million as of October 26, 2025.' The pipeline's stored prior_values entry (17.0) disagrees with the filing's own prior-year comparative (5.5) for what should be the same figure — recommend verifying the earlier extraction before computing or reporting any percentage change on this field.
+[LLM_FLAG] Newsworthy: the cash-flow commodity hedge book flipped from a net asset fair value ($5.5 million per the filing's own prior-year comparative) to a net liability fair value ($(9.0) million) year-over-year — worth noting given Hormel's grain/hog/energy hedging programs.
+[LLM_FLAG] Newsworthy: Hormel explicitly declines to hedge its foreign-currency exposure despite a $705.7 million net FX asset position: 'The Company does not use market risk sensitive instruments to manage this risk.'
+
 === 10-Q | Period ending 2026-07-26 | Processed 2026-09-01 ===
 [DISAPPEARED_FIELD] total_marketable_securities_fv: was $0M, now missing
 [DISAPPEARED_FIELD] fi_total_derivative_asset: was $0M, now missing
