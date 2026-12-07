@@ -1,3 +1,23 @@
+=== 10-K | Period ending 2026-10-31 | Processed 2026-12-07 ===
+[NUMERIC] fx_not_designated_notional: $4,132M → $5,208M (+26.0%) — exceeds 20% threshold
+[DISAPPEARED_FIELD] equity_derivatives_notional: was $166M, now missing
+[NUMERIC] total_derivative_asset: $210M → $402M (+91.4%) — exceeds 20% threshold
+[NUMERIC] total_derivative_liability: $169M → $110M (-34.9%) — exceeds 20% threshold
+[NUMERIC] net_derivative_position: $41M → $292M (+612.2%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $21M → $163M (+676.2%) — exceeds 20% threshold
+[NEW_FIELD] fx_sensitivity_10pct: appeared for first time ($-160M)
+[NEW_FIELD] foreign_currency_sensitivity_loss: appeared for first time ($-160M)
+[NEW_FIELD] interest_rate_sensitivity_loss: appeared for first time ($-160M)
+[LLM_FLAG] ir_swap_notional: rose from $0 (prior) to $125M — a new interest-rate cash-flow-hedge notional appears (table shows 'Interest rate contracts' under cash flow hedges at $125M for FY2026 vs $0 for FY2025); text gives no narrative explanation beyond standard hedge-accounting boilerplate.
+[LLM_FLAG] Fair value hedge 'Interest rate contracts' notional fell from $250M (FY2025) to $0 (FY2026) — this program appears to have matured or been wound down; no explicit wind-down narrative in the excerpted text.
+[LLM_FLAG] total_derivative_asset: rose from $210M (prior) to $402M (+91%, >50% threshold); text does not explain the increase (plausibly FX rate moves against the larger FX hedge book), flagging for verification before quoting.
+[LLM_FLAG] net_derivative_position: rose from $41M (prior) to $292M; driven by the asset-side increase above; not explained narratively in the text.
+[LLM_FLAG] expected_12mo_reclass_from_aoci: rose from $21M (prior) to $163M (large increase, >50% threshold); filing only attributes reclassification differences generically to 'the change of market rate,' with no specific explanation for the magnitude of this swing.
+[LLM_FLAG] commodity_derivatives_notional / equity_derivatives_notional: no line item in this table is explicitly labeled commodity or equity. The only unlabeled, non-FX/IR category is 'Other derivatives' (not designated as hedging instruments; notional $170M FY2026 vs $168M FY2025). Returning null rather than assuming instrument type; note the prior run's equity_derivatives_notional value of 166 appears to rest on an unverified assumption that this 'Other derivatives' line is equity-related.
+[LLM_FLAG] fx_forwards_outstanding intentionally left not_found per schema instruction (use only if derivatives_note fields are empty; they are populated in the companion derivatives_note extraction).
+[LLM_FLAG] ir_sensitivity_100bp left not_found: this section only discloses a 10%-adverse-rate-move sensitivity (captured in interest_rate_sensitivity_loss), not a 100bp-based figure — do not convert/estimate one.
+[LLM_FLAG] No prior_values supplied for this section, so no period-over-period comparison was possible; flags here are based on internal plausibility only.
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-09-01 ===
 [DISAPPEARED_FIELD] total_cash_equivalents_fv: was $990M, now missing
 [DISAPPEARED_FIELD] total_marketable_securities_fv: was $125M, now missing
