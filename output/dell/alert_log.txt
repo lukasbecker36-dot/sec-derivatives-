@@ -1,3 +1,12 @@
+=== 10-Q | Period ending 2026-10-30 | Processed 2026-12-09 ===
+[NUMERIC] total_derivative_asset: $133M → $202M (+51.9%) — exceeds 20% threshold
+[NUMERIC] total_derivative_liability: $92M → $209M (+127.2%) — exceeds 20% threshold
+[NUMERIC] net_derivative_position: $41M → $-7M (-117.1%) — exceeds 20% threshold
+[LLM_FLAG] total_derivative_asset rose from $133M (prior period) to $202M (+51.9%); the filing text gives no explanation for the increase — verify against the full filing before quoting.
+[LLM_FLAG] total_derivative_liability rose from $92M (prior period) to $209M (+127%); the filing text gives no explanation for the increase — verify against the full filing before quoting.
+[LLM_FLAG] net_derivative_position flipped from a net asset of $41M (prior period) to a net liability of $(7)M; the section text attributes this to a larger non-designated FX/IR liability book ('Foreign exchange contracts in a liability position' and 'Interest rate contracts in a liability position' both grew), but gives no narrative explanation for the swing.
+[LLM_FLAG] Cross-currency amortizing swaps hedging the European securitization program are explicitly 'not designated for hedge accounting and expire within five years or less' — a non-designated hedging programme tied to a securitization vehicle, potentially newsworthy for a derivatives journalist.
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-09-16 ===
 [NUMERIC] fx_designated_notional: $7,540M → $9,146M (+21.3%) — exceeds 20% threshold
 [NUMERIC] total_derivative_liability: $158M → $92M (-41.8%) — exceeds 20% threshold
