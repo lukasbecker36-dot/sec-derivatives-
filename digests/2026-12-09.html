@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SEC Derivatives — Daily Digest — 2026-12-09</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; max-width: 760px; margin: 0 auto; padding: 24px; color: #1a1a1a; line-height: 1.55; }
+  h1 { font-size: 20px; margin-bottom: 4px; }
+  h2 { font-size: 16px; margin-top: 32px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+  .summary { font-size: 14px; color: #333; background: #f5f5f3; padding: 12px 16px; border-left: 3px solid #888; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 12px 0; }
+  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+  th { background: #f0f0ee; }
+  .neg { color: #a33; }
+  .pos { color: #275; }
+  .quote { font-style: italic; }
+  .footnote { font-size: 12px; color: #555; margin-top: 8px; }
+  .verified { font-size: 12px; color: #555; margin-top: 32px; border-top: 1px solid #ccc; padding-top: 8px; }
+</style>
+</head>
+<body>
+
+<h1>SEC Derivatives — Daily Digest — 2026-12-09</h1>
+
+<div class="summary">
+2 new filings extracted overnight (filed in the last 7 days), 0 filings held for review.
+</div>
+
+<h2>Leads</h2>
+
+<p><strong>LULU</strong> — lululemon athletica's 10-Q for the quarter ended November 1, 2026 shows its
+FX sensitivity widening: a hypothetical 10% depreciation of the U.S. dollar against its hedged currencies
+would now cut the net fair value of its outstanding forward contracts by $41.5 million, up from
+$33.6 million as of August 2, 2026 (+23.5%) — a figure the filing states directly: <span class="quote">"As
+of November 1, 2026, a 10% depreciation in the U.S. dollar against the hedged currencies would have
+resulted in the net fair value of outstanding derivatives depreciating by $41.5 million."</span> The same
+filing discloses that translating its Canadian subsidiaries added $43.1 million to other comprehensive loss
+over the first three quarters of 2026, <span class="quote">"inclusive of net investment hedge gains,"</span>
+while reporting <span class="quote">"no ineffectiveness from net investment hedges"</span> over the same
+period.</p>
+
+<p><strong>DELL</strong> — Dell Technologies' 10-Q for the quarter ended October 30, 2026 repeats language
+describing its cross-currency amortizing swaps — used to hedge currency and interest-rate risk on its
+European securitization program — as combining <span class="quote">"a Euro-based interest rate swap with a
+British Pound or U.S."</span> (the extracted sentence cuts off at that point in every filing checked). The
+pipeline's notes classifier flagged this passage as a "New instruments" signal, but the identical sentence
+recurs verbatim in Dell's filings back to at least its fiscal 2025 10-K — this is standing disclosure
+language, not a new hedging programme, and should not be reported as one.</p>
+
+<h2>Supplementary movements</h2>
+<table>
+<tr><th>Ticker</th><th>Period (filing date)</th><th>Field</th><th>Current</th><th>Prior</th><th>%</th></tr>
+<tr><td>DELL</td><td>2026-12-08</td><td>total_derivative_asset</td><td>202</td><td>133</td><td class="pos">+51.9%</td></tr>
+<tr><td>DELL</td><td>2026-12-08</td><td>total_derivative_liability</td><td>209</td><td>92</td><td class="pos">+127.2%</td></tr>
+<tr><td>DELL</td><td>2026-12-08</td><td>net_derivative_position</td><td>-7</td><td>41</td><td class="neg">-117.1%</td></tr>
+<tr><td>LULU</td><td>2026-12-08</td><td>fx_sensitivity_10pct</td><td>-41.5</td><td>-33.6</td><td class="neg">-23.5%</td></tr>
+<tr><td>LULU</td><td>2026-12-08</td><td>sensitivity_analysis</td><td>-41.5</td><td>-33.6</td><td class="neg">-23.5%</td></tr>
+<tr><td>LULU</td><td>2026-12-08</td><td>total_derivative_asset</td><td>8.885</td><td>6.275</td><td class="pos">+41.6%</td></tr>
+<tr><td>LULU</td><td>2026-12-08</td><td>total_derivative_liability</td><td>11.507</td><td>8.431</td><td class="pos">+36.5%</td></tr>
+<tr><td>LULU</td><td>2026-12-08</td><td>net_derivative_position</td><td>-2.622</td><td>-2.156</td><td class="neg">-21.6%</td></tr>
+</table>
+<p class="footnote">No field carried an audit flag this cycle. LULU's <code>fx_sensitivity_10pct</code> and
+<code>sensitivity_analysis</code> rows are the same underlying $41.5M/$33.6M figure recorded under two
+field names in the manifest, not two separate swings.</p>
+
+<h2>Held for review</h2>
+<p>No review branches were created since 2026-12-08T04:01:49+00:00.</p>
+
+<h2>Extraction regressions</h2>
+<p>No regressions.</p>
+
+<div class="verified">
+Verified: 2 leads with narrative context, 9 total figures traced to digest_manifest.json new_filings
+entries (8 supplementary-table rows plus the $43.1 million LULU OCI figure quoted in the lead).
+0 extraction regressions and 0 held-for-review branches listed. 0 backfill rows summarised in the header
+count only. Window: 2026-12-08T04:01:49+00:00 onwards; 2 scheduler runs.
+</div>
+
+</body>
+</html>
