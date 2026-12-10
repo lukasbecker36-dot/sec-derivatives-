@@ -19,7 +19,8 @@
       "interest rate swap",
       "foreign exchange forward",
       "commodity contract",
-      "notional amount"
+      "notional amount",
+      "unrealized gain"
     ],
     "non_gaap_metrics": [],
     "unusual_disclosure_patterns": [],
@@ -72,6 +73,17 @@
       ],
       "fields_extracted": 5,
       "fields_null": 7
+    },
+    {
+      "filing_date": "2026-11-01",
+      "form_type": "10-Q",
+      "period_end": "2026-11-01",
+      "processed_at": "2026-12-10T02:17:19Z",
+      "sections_found": [
+        "derivatives_note"
+      ],
+      "fields_extracted": 12,
+      "fields_null": 0
     }
   ]
 }

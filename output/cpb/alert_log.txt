@@ -1,3 +1,14 @@
+=== 10-Q | Period ending 2026-11-01 | Processed 2026-12-10 ===
+[NEW_FIELD] fx_designated_notional: appeared for first time ($144M)
+[NEW_FIELD] fx_not_designated_notional: appeared for first time ($149M)
+[NEW_FIELD] total_derivative_asset: appeared for first time ($12M)
+[NEW_FIELD] total_derivative_liability: appeared for first time ($50M)
+[NEW_FIELD] net_derivative_position: appeared for first time ($-38M)
+[NEW_FIELD] cash_flow_hedge_aoci: appeared for first time ($-4M)
+[NEW_FIELD] expected_12mo_reclass_from_aoci: appeared for first time ($1M)
+[LLM_FLAG] equity_derivatives_notional maps to the deferred-compensation total-return swap notional ($87M at 11/1/2026 vs $83M at 8/2/2026), not a conventional equity derivative program; the filing describes no other equity-linked contracts.
+[LLM_FLAG] commodity_derivatives_notional ($191M) is the sum of the $175M commodity contracts not designated as hedges plus the $16M bifurcated embedded derivative notional in the raw-materials supply contract, matching how the prior-period figure ($189M = $152M + $37M) decomposes; if the pipeline's schema intends 'commodity contracts' narrowly, the figure should be $175M instead.
+
 === 10-K | Period ending 2026-08-02 | Processed 2026-09-24 ===
 [DISAPPEARED_FIELD] fi_fx_derivatives_notional: was $322M, now missing
 [DISAPPEARED_FIELD] fi_fx_designated_notional: was $223M, now missing
