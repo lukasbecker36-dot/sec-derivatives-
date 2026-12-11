@@ -1,0 +1,44 @@
+issuer: Cooper Companies (The)
+ticker: COO
+cik: "711404"
+archetype: minimal_hedger
+sector: TODO  # e.g., technology, industrials, financials
+extraction_mode: llm
+
+# Additional fields identified by LLM analysis (review and adjust)
+fields:
+  fx_sensitivity_pct:
+    description: "Hypothetical percentage move in FX rates used for sensitivity analysis (e.g. 10%)"
+    section: market_risk
+  fx_sensitivity_income_impact_current:
+    description: "Dollar impact on operating income from the hypothetical FX move for the current fiscal year"
+    section: market_risk
+  fx_sensitivity_income_impact_prior:
+    description: "Dollar impact on operating income from the hypothetical FX move for the prior fiscal year (comparative figure)"
+    section: market_risk
+  fx_currencies_exposed:
+    description: "Foreign currencies called out as material exposures (e.g. British pound, Euro, Japanese yen)"
+    section: market_risk
+  interest_rate_sensitivity_bps:
+    description: "Hypothetical interest rate move used for sensitivity analysis (e.g. 1%/100bps)"
+    section: market_risk
+  interest_rate_sensitivity_impact:
+    description: "Resulting impact on quarterly/annual interest expense from the hypothetical rate move, net of swaps"
+    section: market_risk
+  interest_rate_swap_notional:
+    description: "Notional amount of outstanding interest rate swaps used to manage variable-rate debt exposure"
+    section: market_risk
+  fx_forward_notional:
+    description: "Aggregate notional amount of outstanding foreign currency forward contracts"
+    section: market_risk
+  has_derivatives:
+    description: "Whether the filing discloses active use of derivative instruments (Yes/No)"
+    section: market_risk
+
+# Unusual features identified:
+#   - The only section text supplied is the Item 7A Quantitative and Qualitative Disclosures About Market Risk (MD&A) section, not the body of Note 'Financial Derivatives and Hedging' itself, so no notional or fair-value tables are visible in this excerpt even though that note exists elsewhere in the filing.
+#   - FX risk is quantified as a dollar impact on operating income from a hypothetical 10% currency move, given for both the current and prior fiscal year side by side, rather than via a notional/fair-value table.
+#   - Interest rate risk is described qualitatively ('would not have a material impact') for a 1%/100bp move rather than with a dollar figure.
+#   - No explicit hedge-accounting language (e.g. 'designated as cash flow hedges') appears in the market risk section; forwards are described only as minimizing short-term balance sheet exposure, and swaps as managing interest rate risk on variable-rate debt, so designation status is unconfirmed from this excerpt alone.
+#   - Fiscal year end is October 31, not calendar year end, so period_end dates will be offset from most peers.
+
