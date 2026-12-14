@@ -1,0 +1,53 @@
+=== 10-K | Period ending 2026-10-31 | Processed 2026-12-14 ===
+[NUMERIC] fx_derivatives_notional: $36M → $28M (-21.5%) — exceeds 20% threshold
+[NEW_FIELD] fx_designated_notional: appeared for first time ($0M)
+[NEW_FIELD] fx_not_designated_notional: appeared for first time ($28M)
+[NUMERIC] cash_flow_hedge_aoci: $17M → $11M (-33.5%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $-17M → $-12M (+29.8%) — exceeds 20% threshold
+[NEW_FIELD] fx_sensitivity_10pct: appeared for first time ($128M)
+[NEW_FIELD] fx_sensitivity_pct: appeared for first time ($10M)
+[NEW_FIELD] fx_sensitivity_income_impact_current: appeared for first time ($128M)
+[NEW_FIELD] fx_sensitivity_income_impact_prior: appeared for first time ($114M)
+[NEW_FIELD] interest_rate_sensitivity_bps: appeared for first time ($100M)
+[LLM_FLAG] cash_flow_hedge_aoci has fallen for four consecutive fiscal year-ends: $115.1m (FY2023) -> $59.2m (FY2024) -> $23.7m (FY2025) -> $11.3m (FY2026), as reclassifications into earnings keep exceeding new OCI gains on the shrinking swap book: 'Balance gain as of October 31, 2025 $23.7 ... Amount reclassified from accumulated other comprehensive income into earnings, gross ($(17.2), net of tax) (22.7) ... Balance gain as of October 31, 2026 $11.3'. At this pace the designated cash-flow-hedge AOCI balance could approach zero within a year or two - worth watching alongside the swap-notional reduction already flagged in the April 2026 10-Q.
+[LLM_FLAG] Interest-rate sensitivity is disclosed only qualitatively ('would not have a material impact') with no dollar or percentage figure in this section - ir_sensitivity_100bp / interest_rate_sensitivity_impact are genuinely blank in the filing, not an extraction failure.
+[LLM_FLAG] FX sensitivity dollar impact rose from $114.4m (FY2025) to $128.3m (FY2026) on the same 10% hypothetical move (+12%); filing gives no explanation, though this is below the 50% flag threshold.
+
+=== 10-Q | Period ending 2026-07-31 | Processed 2026-12-14 ===
+[NUMERIC] fx_derivatives_notional: $54M → $36M (-33.4%) — exceeds 20% threshold
+
+=== 10-Q | Period ending 2026-04-30 | Processed 2026-12-14 ===
+[NUMERIC] fx_derivatives_notional: $30M → $54M (+82.3%) — exceeds 20% threshold
+[LLM_FLAG] Interest rate swap book was reduced from eight contracts / $1.6bn notional (as of Jan 31 2026, prior quarter) to five contracts / $1.3bn notional (as of Apr 30 2026): 'the Company has five interest rate swap contracts that have a total notional amount of $1.3 billion and remaining maturities of less than two years'. That is a loss of three swaps and $300m of notional in a single quarter with no stated reason (maturity, termination or novation) - worth confirming with Cooper IR.
+
+=== 10-Q | Period ending 2026-01-31 | Processed 2026-12-14 ===
+[NUMERIC] fx_derivatives_notional: $54M → $30M (-45.1%) — exceeds 20% threshold
+[DISAPPEARED_FIELD] fx_designated_notional: was $0M, now missing
+[DISAPPEARED_FIELD] fx_not_designated_notional: was $54M, now missing
+[NUMERIC] cash_flow_hedge_aoci: $24M → $18M (-22.4%) — exceeds 20% threshold
+[VALIDATION] Likely extraction failure: 2/6 previously-populated fields are now null (fx_designated_notional, fx_not_designated_notional)
+
+=== 10-K | Period ending 2025-10-31 | Processed 2026-12-14 ===
+[NUMERIC] fx_derivatives_notional: $27M → $54M (+103.4%) — exceeds 20% threshold
+[NEW_FIELD] fx_designated_notional: appeared for first time ($0M)
+[NEW_FIELD] fx_not_designated_notional: appeared for first time ($54M)
+[NUMERIC] cash_flow_hedge_aoci: $36M → $24M (-33.8%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $-26M → $-20M (+23.8%) — exceeds 20% threshold
+[LLM_FLAG] cash_flow_hedge_aoci fell about 60% within this 10-K's own rollforward, from $59.2m at Oct 31 2024 to $23.7m at Oct 31 2025, as $36.1m was reclassified into earnings against only $0.6m of new OCI gains: 'Balance gain as of October 31, 2024 $59.2 ... Amount reclassified from other comprehensive income into earnings, gross ($(41.9), net of tax) (55.0) ... Balance gain as of October 31, 2025 $23.7'. The filing offers no explanation beyond the mechanical rollforward.
+
+=== 10-Q | Period ending 2025-07-31 | Processed 2026-12-14 ===
+[NUMERIC] fx_derivatives_notional: $58M → $27M (-53.6%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $-22M → $-26M (-20.5%) — exceeds 20% threshold
+
+=== 10-Q | Period ending 2025-04-30 | Processed 2026-12-14 ===
+[NUMERIC] fx_derivatives_notional: $84M → $58M (-30.9%) — exceeds 20% threshold
+[NUMERIC] cash_flow_hedge_aoci: $57M → $31M (-45.8%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $-29M → $-22M (+24.7%) — exceeds 20% threshold
+[LLM_FLAG] Interest rate swap count fell from nine (prior quarter, Jan 31 2025) to eight contracts, and notional from $1.8bn to $1.6bn: 'the Company has eight interest rate swap contracts that have a total notional amount of $1.6 billion' - consistent with one swap maturing; the filing gives no further explanation.
+
+=== 10-Q | Period ending 2025-01-31 | Processed 2026-12-14 ===
+[NEW_FIELD] fx_derivatives_notional: appeared for first time ($84M)
+[NEW_FIELD] ir_swap_notional: appeared for first time ($1,800M)
+[NEW_FIELD] cash_flow_hedge_aoci: appeared for first time ($57M)
+[NEW_FIELD] expected_12mo_reclass_from_aoci: appeared for first time ($-29M)
+

@@ -1,3 +1,13 @@
+=== 10-K | Period ending 2026-10-25 | Processed 2026-12-14 ===
+[NEW_FIELD] fx_derivatives_notional: appeared for first time ($4,500M)
+[NUMERIC] fx_sensitivity_10pct: $-301M → $-362M (-20.3%) — exceeds 20% threshold
+[NUMERIC] fx_hedge_sensitivity: $-301M → $-362M (-20.3%) — exceeds 20% threshold
+[LLM_FLAG] fx_derivatives_notional: outstanding FX notional nearly doubled year-over-year ($4.5 billion vs $2.3 billion a year earlier, both stated in the filing itself: 'the total outstanding notional amount of foreign exchange contracts was $ 4.5 billion and $ 2.3 billion, respectively'); the filing gives no reason for the increase beyond noting FX forwards are entered into monthly — worth asking IR before quoting the change as a trend.
+[LLM_FLAG] ir_swap_notional increased from $500 million (prior) to $600 million — a 20% rise, within normal range but consistent with the broader hedging book growing this period.
+[LLM_FLAG] Fair values of the FX derivative book and the AOCI/reclassification amounts are disclosed only qualitatively ('fair values ... were not material'; 'majority ... expected to be reclassified ... within 12 months') with no dollar figures given in this section — total_derivative_asset, total_derivative_liability, cash_flow_hedge_aoci and expected_12mo_reclass_from_aoci are genuine data gaps, not extraction failures.
+[LLM_FLAG] fx_forwards_outstanding left null/not_found per instruction ('Use only if derivatives_note fields above are empty') — the companion derivatives_note request already reports fx_derivatives_notional = $4.5 billion; this market-risk section gives no separate FX forward notional figure in any case.
+[LLM_FLAG] fx_sensitivity_10pct / fx_hedge_sensitivity rose from $301 million (prior) to $362 million (20% increase) — directionally consistent with the ~95% jump in FX derivative notional reported in the companion derivatives note this period; both moves point the same way but neither filing section explains the driver.
+
 === 10-Q | Period ending 2026-07-26 | Processed 2026-08-21 ===
 [DISAPPEARED_FIELD] total_cash_equivalents_fv: was $4,804M, now missing
 [DISAPPEARED_FIELD] total_marketable_securities_fv: was $7,082M, now missing
