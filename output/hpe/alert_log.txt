@@ -1,3 +1,22 @@
+=== 10-K | Period ending 2026-10-31 | Processed 2026-12-15 ===
+[NUMERIC] fx_not_designated_notional: $7,192M → $8,636M (+20.1%) — exceeds 20% threshold
+[NUMERIC] total_derivative_asset: $181M → $285M (+57.5%) — exceeds 20% threshold
+[NUMERIC] total_derivative_liability: $344M → $270M (-21.5%) — exceeds 20% threshold
+[NUMERIC] net_derivative_position: $-163M → $15M (+109.2%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $28M → $53M (+89.3%) — exceeds 20% threshold
+[NEW_FIELD] fx_sensitivity_10pct: appeared for first time ($-74M)
+[NEW_FIELD] fx_sensitivity_analysis: appeared for first time ($-74M)
+[NEW_FIELD] interest_rate_sensitivity_analysis: appeared for first time ($-227M)
+[LLM_FLAG] total_derivative_asset rose from $181M to $285M (+57.5%, >50% threshold). Text does not explain the increase directly; designated-hedge notional grew from $9,788M to $11,302M (more FX cash-flow and net-investment hedges plus a larger IR fair value hedge, $1,200M vs $600M a year earlier), which is consistent with but not stated as the cause.
+[LLM_FLAG] net_derivative_position swung from -$163M (prior) to +$15M (current), a sign reversal and >50% move. Driven by total derivative liabilities falling from $344M to $270M while assets rose from $181M to $285M; filing gives the balance-sheet detail but no narrative explanation for the swing.
+[LLM_FLAG] expected_12mo_reclass_from_aoci rose from $28M to $53M (+89%). The filing states the $53M estimate but gives no explanation for the change from the prior year's $28M.
+[LLM_FLAG] Deal-contingent/M&A-linked hedge disclosed (historical): 'In fiscal 2024, in connection with the Merger and related debt issuances, the Company entered into interest rate locks for an aggregate notional amount of $ 2.6 billion. These contracts were settled in fiscal 2024 and the Company recognized a loss of $ 42 million in Accumulated other comprehensive loss.'
+[LLM_FLAG] Exotic instrument use for compensation hedging: 'The Company also uses total return swaps, based on equity or fixed income indices, to hedge its executive deferred compensation plan liability.'
+[LLM_FLAG] Collateral mix shift: prior year collateral posted by the Company was $136M, split $120M cash / $16M re-use of counterparty collateral; this year the $68M posted was 'entirely through the re-use of counterparty collateral' — a full shift away from cash collateral.
+[LLM_FLAG] Cumulative fair value hedging adjustment on long-term debt moved from $(4)M to $31M year over year, consistent with the larger IR fair value hedge notional.
+[LLM_FLAG] No prior_values supplied for this section, so no magnitude comparison was possible; fx_sensitivity_10pct ($74M loss) and interest_rate_sensitivity_analysis ($227M loss) are both down from the prior year's $53M and $261M respectively as stated in the filing's own comparative language — note the FX figure moved opposite the usual direction (loss grew from $53M to $74M) while the IR figure shrank (from $261M to $227M).
+[LLM_FLAG] Management commentary flags optionality to restructure interest rate hedges: 'we may choose to terminate a previously executed swap, or swap certain floating interest payments to fixed' — worth watching for an actual termination/restructuring in a subsequent filing.
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-09-22 ===
 [DISAPPEARED_FIELD] total_cash_equivalents_fv: was $3,449M, now missing
 [DISAPPEARED_FIELD] total_marketable_securities_fv: was $224M, now missing
