@@ -1,3 +1,6 @@
+=== 10-Q | Period ending 2026-11-22 | Processed 2026-12-17 ===
+[LLM_FLAG] This quarter's Item 3 disclosure is a single boilerplate paragraph incorporating the FY2026 10-K by reference ("There have been no material changes to our market risks as disclosed in our Annual Report on Form 10-K, for the fiscal year ended August 30, 2026"), so the usual narrative sentences on interest_rate_exposure, investment_holdings, and speculative_activities are absent from this filing's section_text and are correctly returned null rather than carried forward from prior_values.
+
 === 10-K | Period ending 2026-08-30 | Processed 2026-10-08 ===
 [DISAPPEARED_FIELD] fi_total_derivative_asset: was $1M, now missing
 [DISAPPEARED_FIELD] fi_total_derivative_liability: was $10M, now missing

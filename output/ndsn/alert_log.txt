@@ -1,3 +1,16 @@
+=== 10-K | Period ending 2026-10-31 | Processed 2026-12-17 ===
+[NUMERIC] fx_not_designated_notional: $1,146M → $1,463M (+27.7%) — exceeds 20% threshold
+[NUMERIC] fx_forward_notional: $1,146M → $1,463M (+27.7%) — exceeds 20% threshold
+[NUMERIC] cumulative_hedge_adjustment_debt: $1M → $-3M (-423.1%) — exceeds 20% threshold
+[NEW_FIELD] interest_rate_sensitivity: appeared for first time ($6M)
+[LLM_FLAG] cumulative_hedge_adjustment_debt swung from +$0.884M (FY2025, per prior_values) to -$2.856M (FY2026), a sign reversal. Explained by the text: the interest rate swaps moved from an $11,486K gain in interest expense (FY2025) to a $(14,342)K loss (FY2026): 'Interest rate swaps $ ( 14,342 ) $ 11,486 $ — Interest expense'.
+[LLM_FLAG] Newsworthy: fx_not_designated_notional (non-designated FX forward notional) rose 27.7% YoY ($1,145.8M to $1,462.9M, per prior_values vs. this filing) while the designated cross-currency swap notional grew only 3.0% ($842.6M to $867.5M) - increasing reliance on short-duration, non-designated FX hedges relative to designated net-investment hedges.
+[LLM_FLAG] Newsworthy: no counterparty concentration disclosed - 'As of October 31, 2026 and 2025, there were no significant concentrations of credit risk.'
+[LLM_FLAG] Newsworthy/exotic: net investment hedging is executed via cross-currency swaps spanning five currency pairs (EUR, JPY, TWD, SGD, CNY) against USD - 'The Company is a party to various cross currency swaps between the U.S. dollar and Euro, Japanese Yen, Taiwan dollar, Singapore dollar and Chinese Yuan, which were designated as hedges of our net investments in certain foreign subsidiaries.'
+[LLM_FLAG] fx_forwards_outstanding and fx_sensitivity_10pct are not populated here: this section gives no specific FX forward notional dollar figure (only names euro, yen and pound sterling as the primary currencies) and no standardized 10% FX-shock sensitivity - only a historical rate-impact comparison against the prior year's actual rates, which is captured instead in fx_impact_on_sales_and_costs. The derivatives_note section (same filing) carries the FX forward notional ($1,462.9M).
+[LLM_FLAG] ir_sensitivity_100bp is left null rather than reusing interest_rate_sensitivity's value: the filing discloses the rate-shock's impact on annual interest expense, not a change in fair value, so repurposing the figure would mismatch the field's stated kind.
+[LLM_FLAG] Newsworthy: weighted-average variable interest rate fell from 5.10% (Oct 31, 2025) to 3.93% (Oct 31, 2026) - 'The weighted average interest rate of this variable-rate debt was 3.93 percent at October 31, 2026 and 5.10 percent at October 31, 2025.' This rate decline is consistent with the interest rate swap's earnings impact flipping from a gain to a loss and the cumulative hedge adjustment to debt flipping from positive to negative, both reported in the derivatives_note section of this filing.
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-08-21 ===
 [DISAPPEARED_FIELD] fi_fx_derivatives_notional: was $1,970M, now missing
 [DISAPPEARED_FIELD] fi_fx_designated_notional: was $921M, now missing

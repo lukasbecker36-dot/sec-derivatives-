@@ -1,3 +1,8 @@
+=== 10-K | Period ending 2026-11-01 | Processed 2026-12-17 ===
+[LLM_FLAG] Section extraction appears misaligned: this derivatives_note section_text is actually the Debt and Stockholders' Equity footnote content, not a dedicated derivatives/hedging note. No current-period FX, IR swap, commodity or equity notional table, derivative fair value table, or AOCI roll-forward is present, so every quantitative derivatives field is null/not_found.
+[LLM_FLAG] Only derivatives reference in this excerpt is historical: 'In August 2023, we settled all outstanding treasury rate lock contracts for a $371 million gain. The treasury rate lock contracts, which had a notional amount of $5.5 billion, ... were designated as cash flow hedging instruments.' This is a settled FY2023 program, not a current-period position.
+[LLM_FLAG] Management states it 'has entered, and in the future may enter, into treasury rate lock contracts' to hedge variability of cash flows from anticipated future debt issuances -- signals continued/future interest-rate hedging activity, though no new notional is disclosed in this section (consistent with the settled $5.5bn treasury rate lock program noted in the debt footnote).
+
 === 10-Q | Period ending 2026-05-03 | Processed 2026-06-10 ===
 [NEW_FIELD] ir_sensitivity_100bp: appeared for first time ($3,800M)
 [NEW_FIELD] fixed_rate_notes_billion: appeared for first time ($67M)
