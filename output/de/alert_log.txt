@@ -1,3 +1,16 @@
+=== 10-K | Period ending 2026-11-01 | Processed 2026-12-18 ===
+[NUMERIC] total_derivative_asset: $393M → $166M (-57.8%) — exceeds 20% threshold
+[NUMERIC] total_derivative_liability: $389M → $633M (+62.7%) — exceeds 20% threshold
+[NUMERIC] net_derivative_position: $4M → $-467M (-11775.0%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $-9M → $10M (+211.1%) — exceeds 20% threshold
+[VALIDATION] Likely units mismatch: net_derivative_position changed from 4 to -467 (117x)
+[LLM_FLAG] total_derivative_asset: $166M vs prior $393M (-58%). No explicit cause stated in the note, but fair value hedge interest rate contracts moved from a net asset-heavy position ($160 asset/$228 liability in 2025) to a net liability-heavy one ($3 asset/$422 liability in 2026); the related P&L line reads 'Interest rate contracts – Interest expense $( 624 )' for 2026 vs '$103' for 2025. Verify against the filing before quoting.
+[LLM_FLAG] total_derivative_liability: $633M vs prior $389M (+63%), driven primarily by Interest rate contracts under fair value hedges rising to a $422M liability from $228M. Verify against the filing before quoting.
+[LLM_FLAG] net_derivative_position: flipped from a net asset of $4M to a net liability of $(467)M, mirroring the asset/liability swing above. Verify against the filing before quoting.
+[LLM_FLAG] expected_12mo_reclass_from_aoci: flipped sign from $(9)M to $10M; text states 'the amount of gain recorded in OCI at November 1, 2026, that is expected to be reclassified to “Interest expense” in the next twelve months if interest rates remain unchanged is $ 10 after-tax.' Verify against the filing before quoting.
+[LLM_FLAG] Newsworthy: filing discloses discontinued fair-value hedge relationships — 'cumulative fair value hedging amounts on discontinued hedge relationships of short-term borrowings of ($ 32 ) and ($ 30 ) and of long-term borrowings of ($ 143 ) and ($ 185 ) at November 1, 2026, and November 2, 2025, respectively' — indicating de-designated hedges still carried on the balance sheet.
+[LLM_FLAG] Newsworthy: collateral posted against derivatives with credit-risk-related contingent features jumped from $62M to $285M as the aggregate net liability position in those derivatives rose from $356M to $542M: 'we posted $ 285 and $ 62 of cash collateral at November 1, 2026, and November 2, 2025, respectively.'
+
 === 10-K | Period ending 2025-11-02 | Processed 2026-09-16 ===
 [NUMERIC] total_derivative_asset: $207M → $393M (+89.9%) — exceeds 20% threshold
 [NUMERIC] total_derivative_liability: $528M → $389M (-26.3%) — exceeds 20% threshold

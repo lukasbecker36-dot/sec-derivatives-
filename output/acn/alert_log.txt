@@ -1,3 +1,12 @@
+=== 10-Q | Period ending 2026-11-30 | Processed 2026-12-18 ===
+[NUMERIC] total_derivative_asset: $50M → $258M (+415.2%) — exceeds 20% threshold
+[NUMERIC] total_derivative_liability: $515M → $252M (-51.1%) — exceeds 20% threshold
+[NUMERIC] net_derivative_position: $-465M → $6M (+101.3%) — exceeds 20% threshold
+[LLM_FLAG] total_derivative_asset: $257.822M vs prior $50.047M (+415%). Table gives no explanation for the increase in 'Other current assets'/'Other non-current assets' under Cash Flow Hedges and Other Derivatives.
+[LLM_FLAG] total_derivative_liability: $251.804M vs prior $514.596M (-51%). Table gives no explanation for the decrease; text only notes standard counterparty netting provisions, not the cause of the swing.
+[LLM_FLAG] net_derivative_position: flipped from a net liability of $(464.549)M at Aug 31, 2026 to a net asset of $6.018M at Nov 30, 2026 — a sign reversal on the FX hedge book in one quarter with no stated cause in the note. Verify against the filing before quoting.
+[LLM_FLAG] Newsworthy: non-designated FX forward contracts swung from 'net losses of $ 24,730' (three months ended Nov 30, 2025) to 'net gains of $ 49,545' (three months ended Nov 30, 2026), per the Other Derivatives paragraph.
+
 === 10-K | Period ending 2026-08-31 | Processed 2026-10-19 ===
 [NUMERIC] total_derivative_asset: $127M → $50M (-60.7%) — exceeds 20% threshold
 [NUMERIC] total_derivative_liability: $126M → $515M (+306.8%) — exceeds 20% threshold

@@ -1,3 +1,19 @@
+=== 10-K | Period ending 2026-10-31 | Processed 2026-12-18 ===
+[DISAPPEARED_FIELD] ir_swap_notional: was $0M, now missing
+[DISAPPEARED_FIELD] total_derivative_asset: was $16M, now missing
+[DISAPPEARED_FIELD] total_derivative_liability: was $36M, now missing
+[DISAPPEARED_FIELD] net_derivative_position: was $-20M, now missing
+[DISAPPEARED_FIELD] cash_flow_hedge_aoci: was $-112M, now missing
+[DISAPPEARED_FIELD] expected_12mo_reclass_from_aoci: was $-7M, now missing
+[NEW_FIELD] fx_sensitivity_10pct: appeared for first time ($-17M)
+[NEW_FIELD] fixed_rate_notes_billion: appeared for first time ($10M)
+[NEW_FIELD] fx_forwards_notional: appeared for first time ($1,574M)
+[NEW_FIELD] fx_contracts_notional: appeared for first time ($1,574M)
+[NEW_FIELD] foreign_currency_sensitivity: appeared for first time ($-17M)
+[VALIDATION] Likely extraction failure: 6/7 previously-populated fields are now null (ir_swap_notional, total_derivative_asset, total_derivative_liability, net_derivative_position, cash_flow_hedge_aoci...)
+[LLM_FLAG] fx_sensitivity_10pct / foreign_currency_sensitivity reflects only the Euro forward book, not the full ten-currency FX notional exposure: 'if the Euro were to depreciate by 10% compared to the U.S. dollar... the fair value of the contracts would decrease by approximately $16.7 million.' Do not present this as a portfolio-wide 10% FX sensitivity figure.
+[LLM_FLAG] Deferred payment on settlement of an interest rate treasury lock totaling $88.5 million ($22.1 million/year through 2030, 3.45% rate) is still being amortized on the balance sheet — a previously terminated/settled IR hedge, worth noting for readers tracking hedge terminations or legacy derivative obligations.
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-08-27 ===
 [DISAPPEARED_FIELD] total_cash_equivalents_fv: was $198M, now missing
 [DISAPPEARED_FIELD] total_marketable_securities_fv: was $72M, now missing
