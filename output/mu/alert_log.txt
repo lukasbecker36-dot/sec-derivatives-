@@ -1,3 +1,21 @@
+=== 10-Q | Period ending 2026-12-03 | Processed 2026-12-21 ===
+[DISAPPEARED_FIELD] fx_derivatives_notional: was $36,070M, now missing
+[DISAPPEARED_FIELD] fx_designated_notional: was $15,922M, now missing
+[NUMERIC] fx_not_designated_notional: $20,148M → $31,344M (+55.6%) — exceeds 20% threshold
+[DISAPPEARED_FIELD] commodity_derivatives_notional: was $446M, now missing
+[DISAPPEARED_FIELD] total_derivative_asset: was $152M, now missing
+[DISAPPEARED_FIELD] total_derivative_liability: was $-167M, now missing
+[DISAPPEARED_FIELD] net_derivative_position: was $-15M, now missing
+[DISAPPEARED_FIELD] ir_sensitivity_100bp: was $200M, now missing
+[DISAPPEARED_FIELD] fx_sensitivity_10pct: was $-2,910M, now missing
+[DISAPPEARED_FIELD] fixed_rate_notes_billion: was $3M, now missing
+[DISAPPEARED_FIELD] fx_sensitivity: was $-2,910M, now missing
+[VALIDATION] Likely extraction failure: 10/11 previously-populated fields are now null (fx_derivatives_notional, fx_designated_notional, commodity_derivatives_notional, total_derivative_asset, total_derivative_liability...)
+[LLM_FLAG] fx_not_designated_notional rose from $20,148M to $31,344M (+55.6% QoQ), exceeding the 50% threshold; the text offers no explanation beyond the standing description of the rolling hedge strategy ('We generally utilize a rolling hedge strategy with currency forward contracts that mature within one year to hedge our exposures of monetary assets and liabilities from changes in currency exchange rates') — no specific driver for the jump is given.
+[LLM_FLAG] fx_designated_notional and commodity_derivatives_notional could not be isolated this quarter: the table only breaks notional out by hedge-designation category (cash flow hedges $5,089 / fair value hedges $14,170 / non-designated $31,344), not by instrument type, whereas the prior period's figures (fx_designated_notional=15,922; commodity_derivatives_notional=446) imply a finer FX-vs-commodity split was available before. This is a reduction in disclosure granularity worth noting.
+[LLM_FLAG] total_derivative_asset/total_derivative_liability/net_derivative_position also could not be quantified: the filing states fair values and gains/losses 'were not material for the periods presented' instead of giving dollar figures, unlike the prior period's reported values (asset $152M, liability -$167M, net -$15M) — another drop in disclosure granularity versus the comparable period.
+[LLM_FLAG] This Item 3 section is pure incorporation-by-reference boilerplate ('There have been no material changes to our market risk during the three months ended December 3, 2026.') pointing back to the FY2026 10-K; it contains no quantitative figures for this quarter, so none of the prior_values (ir_sensitivity_100bp=200, fx_sensitivity_10pct=-2910, fixed_rate_notes_billion=2.79, fx_sensitivity=-2910) can be confirmed, updated, or carried forward from this section.
+
 === 10-K | Period ending 2026-09-03 | Processed 2026-10-12 ===
 [NUMERIC] fx_derivatives_notional: $22,095M → $36,070M (+63.2%) — exceeds 20% threshold
 [NUMERIC] fx_designated_notional: $9,664M → $15,922M (+64.8%) — exceeds 20% threshold

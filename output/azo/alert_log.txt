@@ -1,3 +1,13 @@
+=== 10-Q | Period ending 2026-11-21 | Processed 2026-12-21 ===
+[DISAPPEARED_FIELD] fx_forwards_outstanding: was $0M, now missing
+[DISAPPEARED_FIELD] fx_sensitivity_10pct: was $-117M, now missing
+[DISAPPEARED_FIELD] mexican_net_assets: was $1,300M, now missing
+[DISAPPEARED_FIELD] fx_rate_change: was $9M, now missing
+[DISAPPEARED_FIELD] fx_sensitivity: was $-117M, now missing
+[VALIDATION] Likely extraction failure: 5/11 previously-populated fields are now null (fx_forwards_outstanding, fx_sensitivity_10pct, mexican_net_assets, fx_rate_change, fx_sensitivity)
+[LLM_FLAG] mexican_net_assets, fx_rate_change, fx_sensitivity, fx_sensitivity_10pct, fx_forwards_outstanding and marketable_equity_value/equity_sensitivity_10pct are not discussed anywhere in this quarter's market risk section_text (unlike prior periods, which had non-null values of 1300.0, 9.0 and -116.6 for the Mexican/FX fields) — nothing in the text explains their absence; verify whether the full 10-Q market risk section was fully captured or whether AutoZone genuinely dropped this disclosure this quarter.
+[LLM_FLAG] variable_rate_debt rose from $1,000M to $1,200M (+20%) — text attributes the overall debt change to 'the $201.8 million net increase in commercial paper', consistent with the variable-rate increase.
+
 === 10-K | Period ending 2026-08-29 | Processed 2026-10-27 ===
 [DISAPPEARED_FIELD] total_marketable_securities_fv: was $141M, now missing
 [DISAPPEARED_FIELD] corporate_debt_securities_fv: was $29M, now missing
