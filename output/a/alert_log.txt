@@ -1,3 +1,14 @@
+=== 10-K | Period ending 2026-10-31 | Processed 2026-12-22 ===
+[DISAPPEARED_FIELD] ir_swap_notional: was $0M, now missing
+[NUMERIC] total_derivative_asset: $9M → $12M (+33.3%) — exceeds 20% threshold
+[NUMERIC] total_derivative_liability: $9M → $16M (+77.8%) — exceeds 20% threshold
+[DISAPPEARED_FIELD] cash_flow_hedge_aoci: was $12M, now missing
+[NUMERIC] expected_12mo_reclass_from_aoci: $-3M → $-5M (-66.7%) — exceeds 20% threshold
+[LLM_FLAG] total_derivative_liability rose from $9M (prior period) to $16M (+78%); the filing does not narrate a cause for the fair-value table move beyond the gross asset/liability figures themselves — worth independent verification before quoting.
+[LLM_FLAG] net_derivative_position flipped from flat/zero (prior) to a net liability of -$4M; driven by the liability-side increase noted above, no explanatory narrative given.
+[LLM_FLAG] expected_12mo_reclass_from_aoci increased in magnitude from -$3M to -$5M (+67%); filing states the figure without explanation: 'the estimated amount expected to be reclassified from accumulated other comprehensive income (loss) to cost of revenue within the next twelve months is a loss of $ 5 million.'
+[LLM_FLAG] Counterparty/collateral disclosure: 'The aggregate fair value of all derivative instruments with credit-risk-related contingent features that were in a net liability position as of October 31, 2026, was approximately $ 11 million,' with contingent features tied to Agilent's corporate credit rating and subject to counterparty collateral calls — relevant for a counterparty-risk angle, though the filing notes the triggers 'had not been triggered as of October 31, 2026.'
+
 === 10-Q | Period ending 2026-07-31 | Processed 2026-09-10 ===
 [NUMERIC] fx_derivatives_notional: $665M → $832M (+25.1%) — exceeds 20% threshold
 [NUMERIC] fx_designated_notional: $549M → $692M (+26.0%) — exceeds 20% threshold
