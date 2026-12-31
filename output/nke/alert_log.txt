@@ -1,3 +1,25 @@
+=== 10-Q | Period ending 2026-11-30 | Processed 2026-12-31 ===
+[NUMERIC] total_derivative_asset: $190M → $623M (+227.9%) — exceeds 20% threshold
+[NUMERIC] net_derivative_position: $-153M → $311M (+303.3%) — exceeds 20% threshold
+[NUMERIC] cash_flow_hedge_aoci: $-213M → $364M (+270.9%) — exceeds 20% threshold
+[NUMERIC] expected_12mo_reclass_from_aoci: $-149M → $230M (+254.4%) — exceeds 20% threshold
+[DISAPPEARED_FIELD] fixed_rate_notes_billion: was $8M, now missing
+[DISAPPEARED_FIELD] fx_forward_var: was $66M, now missing
+[DISAPPEARED_FIELD] interest_rate_swap_notional: was $2,400M, now missing
+[DISAPPEARED_FIELD] interest_rate_swap_fair_value: was $-4M, now missing
+[DISAPPEARED_FIELD] long_term_debt_principal: was $8,000M, now missing
+[DISAPPEARED_FIELD] long_term_debt_fair_value: was $6,805M, now missing
+[DISAPPEARED_FIELD] average_monthly_fx_derivative_change: was $199M, now missing
+[VALIDATION] Likely extraction failure: 7/16 previously-populated fields are now null (fixed_rate_notes_billion, fx_forward_var, interest_rate_swap_notional, interest_rate_swap_fair_value, long_term_debt_principal...)
+[LLM_FLAG] total_derivative_asset rose from $190M to $623M (+228%, exceeds the 50% threshold). The filing's own tables show the increase concentrated in FX forwards/options (e.g. 'Prepaid expenses and other current assets' FX forward asset line moved from $111M to $440M), but no narrative explains the underlying FX rate move driving it.
+[LLM_FLAG] net_derivative_position flipped from a net liability of -$153M (May 31, 2026) to a net asset of +$311M (November 30, 2026), mirroring the derivative-asset increase above; the filing gives no explanation for the market move itself.
+[LLM_FLAG] cash_flow_hedge_aoci swung from -$213M to +$364M, a sign flip and >50% change. The filing attributes the move to 'Other comprehensive gains (losses) before reclassifications' of $483M (three months ended November 30, 2026) in the cash flow hedge column, consistent with the stronger FX forward values noted above, but does not explain the FX move itself.
+[LLM_FLAG] expected_12mo_reclass_from_aoci flipped from -$149M (expected losses) to +$230M (expected gains): 'Approximately $230 million of deferred net gains, net of tax, ... are expected to be reclassified to Net income during the next 12 months' — consistent with the AOCI swing to a net gain position above.
+[LLM_FLAG] Collateral flows shifted materially: 'the Company received $ 257 million and no cash collateral, respectively, from various counterparties on the derivative asset balance and posted $ 48 million and $ 119 million of cash collateral, respectively, to various counterparties on the derivative liability balance' — cash collateral received went from $0 to $257M quarter-over-quarter.
+[LLM_FLAG] Interest rate swap fair value moved from near flat (asset $6M, liability $10M at May 31, 2026) to a $85M liability with no offsetting asset at November 30, 2026, on an unchanged-in-magnitude $2.5B notional fair-value-hedge swap book — a notable mark-to-market swing the filing does not explain.
+[LLM_FLAG] Outstanding FX hedging notional declined quarter-over-quarter: cash flow hedge notional from $16.4B to $13.9B and undesignated notional from $5.0B to $4.5B, per the Cash Flow Hedges and Undesignated Derivative Instruments disclosures — a reduction in gross hedging activity worth noting even though it falls short of the 50% flag threshold.
+[LLM_FLAG] This Item 7A section is a pure incorporation-by-reference: 'There have been no material changes from the information previously reported under Part II, Item 7A within our Annual Report on Form 10-K for the fiscal year ended May 31, 2026.' It contains no quantitative data at all, so every schema field is not_found from this text. The numeric parentheticals in several schema field descriptions (e.g. '$21M', '$2,400M total', '$200M fiscal 2025') are prior-period reference values embedded in the schema itself, not statements found in this filing's section_text, and were not used — carrying them forward as if newly disclosed would misrepresent a quarter with no updated Item 7A figures.
+
 === 10-K | Period ending 2026-05-31 | Processed 2026-10-09 ===
 [NUMERIC] fx_not_designated_notional: $4,000M → $5,000M (+25.0%) — exceeds 20% threshold
 [NUMERIC] total_derivative_asset: $131M → $190M (+45.0%) — exceeds 20% threshold
